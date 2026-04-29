@@ -1,0 +1,6 @@
+﻿# Copy this file to terraform.tfvars and fill in your values
+
+subscription_id = "your-azure-subscription-id"
+location        = "westeurope"
+environment     = "dev"
+project_name    = "hubspoke"
